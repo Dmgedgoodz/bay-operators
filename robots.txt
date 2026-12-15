@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dmgedgoodz.github.io/bay-operators/sitemap.xml
